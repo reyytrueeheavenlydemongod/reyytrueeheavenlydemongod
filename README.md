@@ -40,49 +40,49 @@
 <img src="https://media.tenor.com/36y7ERdf9rsAAAAj/persona-5.gif" width=390 align="left">
 <div align="center">
 
-**Who Am I? ・ 自己紹介**
+( Who Am I? ・ 自己紹介 )
 
 </div>
 
-**✧ Introduction ・ 序章**
+TL;DR — ReyyZhouu, All-Round Senior Developer ・ 序章
 
-Halo, aku **ReyyZhouu** (ryyxiaoyan), **Senior Developer** asal **Indonesia** 🇮🇩. Sudah bertahun-tahun aku berkecimpung di dunia IT, development, dan security.
+Halo, aku ( ReyyZhouu / ryyxiaoyan ), Senior Developer asal ( Indonesia 🇮🇩 ). Sudah bertahun-tahun aku berkecimpung di dunia IT, development, dan security.
 
-Kalau ditanya aku ini developer bidang apa, jawabanku **All-Round**. Aku suka mengerjakan sesuatu dari nol: mulai dari ide, tampilan, kode, keamanan, sampai akhirnya bisa dipakai orang.
+Kalau ditanya aku ini developer bidang apa, jawabanku All-Round. Aku suka mengerjakan sesuatu dari nol: mulai dari ide, tampilan, kode, keamanan, sampai akhirnya bisa dipakai orang.
 
 <br clear="all">
 
-**~ My Perspective ・ 根源**
+~ My Perspective ・ 根源
 
-My professional journey is driven by **continuous learning**, **practical experience**, and a strong commitment to delivering **complete and functional systems** for real-world needs. To me, a great system stands on **logic**, **design**, and **security**.
+My professional journey is driven by continuous learning, practical experience, and a strong commitment to delivering complete and functional systems for real-world needs. To me, a great system stands on logic, design, and security.
 
-**~ Coding ・ 開発**
+~ Coding ・ 開発
 
-Over time, I have developed **solid experience** across the **web development ecosystem**, where **logic meets creativity and visual design**. Alongside web technologies, I have expanded my skills into **mobile development** with `Flutter`, as well as building **WhatsApp bots**. I have mastered all programming languages, but I see them as tools, while **problem solving** is what truly matters.
+Over time, I have developed solid experience across the web development ecosystem, where logic meets creativity and visual design. Alongside web technologies, I have expanded my skills into mobile development with ( Flutter ), as well as building WhatsApp bots. I have mastered all programming languages, but I see them as tools, while problem solving is what truly matters.
 
-**~ Cyber Security ・ 防御**
+~ Cyber Security ・ 防御
 
-I have spent a long time in the **cyber security** field, with a strong understanding of **injection attacks** such as `SQL Injection` and `XSS`, along with various other vulnerabilities. I study how they work in order to close them, and I only test systems where I have permission.
+I have spent a long time in the cyber security field, with a strong understanding of injection attacks such as ( SQL Injection ) and ( XSS ), along with various other vulnerabilities. I study how they work in order to close them, and I only test systems where I have permission.
 
-**~ Community ・ 仲間**
+~ Community ・ 仲間
 
-I run a cyber security community called **ZhouuSeol Cyber**. I believe knowledge becomes more valuable when it is shared, so we can learn and protect each other together.
+I run a cyber security community called ( ZhouuSeol Cyber ). I believe knowledge becomes more valuable when it is shared, so we can learn and protect each other together.
 
-**~ Design ・ 意匠**
+~ Design ・ 意匠
 
-Beyond coding, I am also skilled in **UI/UX mobile app design**, **poster design**, and **editing**. I want my work to not only function well, but also look good.
+Beyond coding, I am also skilled in UI/UX mobile app design, poster design, and editing. I want my work to not only function well, but also look good.
 
-**~ My Projects ・ 実績**
+~ My Dream ・ 꿈 ・ 梦想
 
-* **NekuAPI Pro**: a multi-feature web platform for Indonesian users
-* **Seol Lin'er**: a WhatsApp bot ecosystem built on Baileys
-* **DRAMORA**: a drama catalog website
+I dream of visiting many countries, especially Korea (한국) and China (中国). My journey started in Indonesia, and I want my work and my steps to reach far beyond it.
 
-**~ My Dream ・ 꿈 ・ 梦想**
+Final Verdict ・ 実績
 
-I dream of visiting many countries, especially **Korea (한국)** and **China (中国)**. My journey started in **Indonesia**, and I want my work and my steps to reach far beyond it.
+- ( NekuAPI Pro ): a multi-feature web platform for Indonesian users
+- ( Seol Lin'er ): a WhatsApp bot ecosystem built on Baileys
+- ( DRAMORA ): a drama catalog website
 
-**TL;DR ・ 結論**
+Kesimpulan ・ 結論
 
 Idea ≈ Design  
 Code = Foundation  
@@ -126,9 +126,9 @@ Indonesia ≠ Limit 🌏
 
 > [!Caution]
 >
-> Code is never finished, it only gets **better**.
+> Code is never finished, it only gets ( better ).
 >
-> What you see here is built with **practice**, **curiosity**, and **persistence**.
+> What you see here is built with ( practice ), ( curiosity ), and ( persistence ).
 
 </br>
 
