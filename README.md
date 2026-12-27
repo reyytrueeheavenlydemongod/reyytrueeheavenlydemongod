@@ -8,7 +8,7 @@
 -->
 
 <!-- Banner  -->
-<a href="https://github.com/Glauedson">
+<a href="https://github.com/reyytrueeheavenlydemongod">
   <img src="assets/images/Banner Persona.svg" alt="Banner"  style="width:100%; height:auto"/>
 </a>
 
